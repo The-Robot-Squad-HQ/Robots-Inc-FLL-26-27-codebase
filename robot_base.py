@@ -31,7 +31,7 @@ Color.LIGHT_BLUE = Color(h=196, s=89, v=81)
 # Neutral & Ambient Colors
 Color.WHITE = Color(h=160, s=5, v=95) #Color.WHITE Color(h=173, s=17, v=84)
 Color.LIGHT_GREY = Color(h=191, s=36, v=55) # Color.LIGHT_GREY Color(h=191, s=36, v=55)
-Color.DARK_GREY = Color(h=192, s=46, v=10)
+Color.DARK_GREY = Color(h=190, s=40, v=33)
 Color.NONE = Color(h=0, s=0, v=0)
 
 color_sensor.detectable_colors([
