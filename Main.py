@@ -20,9 +20,9 @@ class mission_selector(fullbot):
             Color.RED: [daphne, haydn_104_opening],
             Color.YELLOW: [mia, haydn_104_opening],
             Color.DARK_GREY: [wael, haydn_104_opening],
-            Color.WHITE: [teemoXmia, final_countdown],
+            Color.WHITE: [teemoXmia, haydn_104_opening],
             Color.ORANGE: [teemo, ants_go_marching],
-            Color.LIGHT_BLUE: [noahXremiXjiggle, haydn_104_opening],
+            Color.LIGHT_BLUE: [noahXremiXjiggle, final_countdown],
             Color.NONE: [swapside, haydn_104_opening],
             Color.LIGHT_GREY: [khai, haydn_104_opening]
         }
