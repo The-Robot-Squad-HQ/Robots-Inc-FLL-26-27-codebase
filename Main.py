@@ -19,7 +19,7 @@ class mission_selector(fullbot):
         self.colorcode = {
             Color.RED: [daphne, haydn_104_opening],
             Color.YELLOW: [mia, haydn_104_opening],
-            Color.MAGENTA: [wael, haydn_104_opening],
+            Color.DARK_GREY: [wael, haydn_104_opening],
             Color.WHITE: [teemoXmia, final_countdown],
             Color.ORANGE: [teemo, ants_go_marching],
             Color.LIGHT_BLUE: [noahXremiXjiggle, haydn_104_opening],
@@ -62,7 +62,7 @@ class mission_selector(fullbot):
                 self.hub.display.char(self.numtolet[1])
             elif readcolor == Color.YELLOW:
                 self.hub.display.char(self.numtolet[2])
-            elif readcolor == Color.MAGENTA:
+            elif readcolor == Color.DARK_GREY:
                 self.hub.display.char(self.numtolet[3])
             elif readcolor == Color.ORANGE:
                 self.hub.display.char(self.numtolet[4])
