@@ -12,5 +12,5 @@ async def wael():
     await robot.straight.drive(600,500)
     await robot.turn.Larc_turn(60, 200)
     await robot.turn.Larc_turn(-60, 200)
-    await robot.straight.drive(-650,1000)
+    await robot.straight.drive(-800,1000)
 #___________________________________________________________________________
