@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Pybricks: Flash & Run USB",
+      "type": "shell",
+      "command": "& \"${workspaceFolder}\\.venv\\Scripts\\pb.connect\"; & \"${workspaceFolder}\\.venv\\Scripts\\pb.exe\" run Main.py",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    }
+  ]
+}
