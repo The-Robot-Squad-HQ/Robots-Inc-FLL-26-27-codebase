@@ -1,3 +1,5 @@
+#code just reads out ports for debug
+
 from pybricks.pupdevices import Motor, ColorSensor
 from pybricks.parameters import Port
 

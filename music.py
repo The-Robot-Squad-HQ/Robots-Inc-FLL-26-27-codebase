@@ -1,6 +1,8 @@
+#top level imports for music
 from robot_base import fullbot
 from pybricks.tools import wait
 
+#music class maps notes to frequencies to beep
 class music_base(fullbot):
     def __init__(self):
         super().__init__()
@@ -51,15 +53,18 @@ class music_base(fullbot):
             'A#8': 7458.62, 'B8': 7902.13,
         }
 
+    #helper function checks if the note is a rest
     def is_rest(self, note):
         return note in (None, 'REST', 'R', '-')
 
+    #plays a note based on letter given
     def play(self, note, duration=200):
         if self.is_rest(note):
             self.time.wait(duration)
         elif note in self.notes:
             self.hub.speaker.beep(round(self.notes[note]), duration)
 
+    #asyncronous music player to play during missions
     async def play_async(self, note, duration=200):
         if self.is_rest(note):
             await wait(duration)
@@ -68,12 +73,13 @@ class music_base(fullbot):
             self.hub.speaker.beep(round(self.notes[note]), duration)
             await wait(duration)
 
-
+#class holding songs
 class song_base(music_base):
     def __init__(self, *notes):
         super().__init__()
         self.song = list(notes)
 
+    #plays the song reading through array of notes
     def play_song(self, default_duration=200, gap=30):
         for item in self.song:
             if isinstance(item, tuple):
@@ -87,6 +93,7 @@ class song_base(music_base):
             if not self.is_rest(note) and gap > 0:
                 self.time.wait(gap)
 
+    #function to play in bg of mission
     async def play_background(self, default_duration=200, gap=25, loop=True):
         while True:
             for item in self.song:
