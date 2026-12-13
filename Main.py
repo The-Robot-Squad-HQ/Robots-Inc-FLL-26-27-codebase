@@ -16,9 +16,11 @@ from Mission_codes.M02_mia import mia
 from Mission_codes.M03_daphne import daphne
 from Mission_codes.M06_teemo import teemo
 from Mission_codes.M07_noahXremiXjiggle import noahXremiXjiggle
+from Mission_codes.M08_wael import waelandremi
 from Mission_codes.M12_teemoXmia import teemoXmia
 from Mission_codes.M13_khai import khai
 from Mission_codes.M_UND_swapside import swapside
+
 
 #extra import for music and sfx to work
 from music import *
@@ -37,7 +39,8 @@ class mission_selector(fullbot):
             Color.WHITE: [teemoXmia, haydn_104_opening],
             Color.ORANGE: [teemo, ants_go_marching],
             Color.LIGHT_BLUE: [noahXremiXjiggle, final_countdown],
-            Color.NONE: [swapside, haydn_104_opening],
+            #Color.NONE: [swapside, haydn_104_opening],
+            Color.NONE: [waelandremi, haydn_104_opening],
             Color.LIGHT_GREY: [khai, haydn_104_opening]
         }
         self.numtolet = [
