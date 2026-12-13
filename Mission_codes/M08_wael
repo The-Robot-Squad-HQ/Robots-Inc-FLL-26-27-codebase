@@ -1,6 +1,6 @@
 from robot_base import fullbot
 
-async def waelandremi()
+async def waelandremi():
     robot = fullbot()
 
     robot.straight.drive(690,275)
