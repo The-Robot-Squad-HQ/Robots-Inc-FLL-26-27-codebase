@@ -1,0 +1,7 @@
+from robot_base import fullbot
+
+async def waelandremi()
+    robot = fullbot()
+
+    robot.straight.drive(690,275)
+    robot.front_attach.run_angle(90,650)
