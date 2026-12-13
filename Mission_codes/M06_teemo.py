@@ -14,7 +14,7 @@ async def teemo():
     # Push the ants
     await robot.straight.drive(186, 100)
     #back up 150 mm
-    await robot.straight.drive(-70, 250)
+    await robot.straight.drive(-60, 250)
     #wide turn around window to the past
     await robot.turn.Rtturn(90, 250)
     #final move into home base
