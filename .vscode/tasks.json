@@ -1,18 +1,31 @@
 {
-  "version": "2.0.0",
-  "tasks": [
-    {
-      "label": "Pybricks: Flash & Run USB",
-      "type": "shell",
-      "command": "& \"${workspaceFolder}\\.venv\\Scripts\\pb.connect\"; & \"${workspaceFolder}\\.venv\\Scripts\\pb.exe\" run Main.py",
-      "group": {
-        "kind": "build",
-        "isDefault": true
-      },
-      "presentation": {
-        "reveal": "always",
-        "panel": "shared"
-      }
-    }
-  ]
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Pybricks: Run USB",
+            "type": "shell",
+            "command": "& \"${workspaceFolder}\\.venv\\Scripts\\pb.exe\" connect --transport usb ; & \"${workspaceFolder}\\.venv\\Scripts\\pb.exe\" run Main.py",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Pybricks: Run BLE",
+            "type": "shell",
+            "command": "& \"${workspaceFolder}\\.venv\\Scripts\\pb.exe\" connect --transport ble ; & \"${workspaceFolder}\\.venv\\Scripts\\pb.exe\" run Main.py",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        }
+    ]
 }
