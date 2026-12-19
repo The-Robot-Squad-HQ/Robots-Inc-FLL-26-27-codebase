@@ -1,5 +1,5 @@
 """
-CODE ROBOT BASE
+COODE ROBOT BASE
 Functionality: Holds a superclass that has all our robot movements plus color initializations/fine tunings
 Anything in () in comments is a note
 THIS IS WHAT GETS HANDED TO EVERY OTHER CODE SO THAT OUR BOT CAN MOVE
@@ -23,8 +23,8 @@ top_attach = Motor(Port.A)
 
 # Boost max speed (deg/s) and acceleration (deg/s^2)
 # Default speed limit is usually ~1000 deg/s; acceleration is ~2000 deg/s^2
-front_attach.control.limits(speed=3000, acceleration=6000)
-top_attach.control.limits(speed=3000, acceleration=6000)
+front_attach.control.limits(speed=1500, acceleration=6000)
+top_attach.control.limits(speed=1500, acceleration=6000)
 
 drive_base = DriveBase(left_motor, right_motor, wheel_diameter=102, axle_track=120)
 drive_base.use_gyro(True)
