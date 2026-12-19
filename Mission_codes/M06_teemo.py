@@ -8,7 +8,7 @@ async def teemo():
     # Make a big forward right turn (280mm inner radius, 180 degrees)
     await robot.turn.Rwturn(280, 75, 250)
     #move attachment
-    await robot.front_attach.run_angle(500, 200)
+    await robot.front_attach.run_angle(500, 400)
     #finish big
     await robot.turn.Rwturn(280, 60, 250)
     # Push the ants
