@@ -33,7 +33,19 @@ class mission_selector(fullbot):
     #   numtolet: an array to index which letter to show based on index (slightly unnessacary, not true indexing of codes instead doing a raed through)
     def __init__(self):
         super().__init__()
-        self.colorcode = {
+        self.colorcode1 = {
+            Color.RED: [daphne, haydn_104_opening],
+            Color.YELLOW: [mia, haydn_104_opening],
+            Color.DARK_GREY: [wael, haydn_104_opening],
+            Color.WHITE: [teemoXmia, haydn_104_opening],
+            Color.ORANGE: [teemo, ants_go_marching],
+            Color.LIGHT_BLUE: [noahXremiXjiggle, final_countdown],
+            #Color.NONE: [swapside, haydn_104_opening],
+            #Color.NONE: [waelandremi, haydn_104_opening],
+            Color.NONE: [miaxluke, haydn_104_opening],
+            Color.LIGHT_GREY: [khai, haydn_104_opening]
+        }
+        self.colorcode2 = {
             Color.RED: [daphne, haydn_104_opening],
             Color.YELLOW: [mia, haydn_104_opening],
             Color.DARK_GREY: [wael, haydn_104_opening],
@@ -59,16 +71,27 @@ class mission_selector(fullbot):
     #acutall color picker, uses _run_mission_tak to run codes asyncronously. checks color -> looks up color in dictionary -> runs code
     def colorrun(self, colorread):
         print('running colorrun on color:', colorread)
-        if colorread in self.colorcode:
-            mission_func = self.colorcode[colorread][0]
-            song = self.colorcode[colorread][1]
-            #this part is just a asyncronous task running both mission and song
-            run_task(multitask(
-                self._run_mission_task(mission_func),
-                song.play_background(gap=50, loop=True),
-                race=True
-            ))
-            self.hub.speaker.beep(0,0)
+        if colorread in self.colorcode1 or colorread in self.colorcode2:
+            if self.mode == 1:
+                mission_func = self.colorcode1[colorread][0]
+                song = self.colorcode1[colorread][1]
+                #this part is just a asyncronous task running both mission and song
+                run_task(multitask(
+                    self._run_mission_task(mission_func),
+                    song.play_background(gap=50, loop=True),
+                    race=True
+                ))
+                self.hub.speaker.beep(0,0)
+            elif self.mode == 2:
+                mission_func = self.colorcode2[colorread][0]
+                song = self.colorcode2[colorread][1]
+                #this part is just a asyncronous task running both mission and song
+                run_task(multitask(
+                    self._run_mission_task(mission_func),
+                    song.play_background(gap=50, loop=True),
+                    race=True
+                ))
+                self.hub.speaker.beep(0,0)
 
     #called secondary because secondary hub too complex for one line comment will explain through
     def secondary(self):

@@ -59,6 +59,7 @@ color_sensor.detectable_colors([
 
 #superclass that holds all of our settingsd every movement class inheirits from it
 class robot_base_class:
+    mode = 1
     def __init__(self):
         self.hub = hub
         self.db = drive_base
