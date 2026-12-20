@@ -21,6 +21,11 @@ color_sensor = ColorSensor(Port.F)
 front_attach = Motor(Port.E)
 top_attach = Motor(Port.A)
 
+# Boost max speed (deg/s) and acceleration (deg/s^2)
+# Default speed limit is usually ~1000 deg/s; acceleration is ~2000 deg/s^2
+front_attach.control.limits(speed=1500, acceleration=6000)
+top_attach.control.limits(speed=1500, acceleration=6000)
+
 drive_base = DriveBase(left_motor, right_motor, wheel_diameter=102, axle_track=120)
 drive_base.use_gyro(True)
 
@@ -122,3 +127,4 @@ class fullbot(robot_base_class):
         self.straight = straight_base_class()
         self.turn = turn_base_class()
         self.time = time_class()
+        self.mode = 1
