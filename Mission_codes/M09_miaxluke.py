@@ -11,5 +11,5 @@ async def miaxluke():
   await robot.front_attach.run_angle(10, 250)
   await robot.straight.drive(-10, 250)
   await robot.turn.Ltturn(-25, 250)
-  await robot.straight.drive(-810, 250)
+  await robot.straight.drive(250,-810 )
 #___________________________________________________________________________
