@@ -2,7 +2,7 @@
 from robot_base import fullbot
 
 async def miaxluke():
-  robot = fullbot
+  robot = fullbot()
     #code here
   await robot.straight.drive(1090, 250)
   await robot.turn.ltturn(25, 250)
