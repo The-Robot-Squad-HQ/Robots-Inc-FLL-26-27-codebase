@@ -89,7 +89,7 @@ class mission_selector(fullbot):
         #right_pressed is a flag to check is we have already pressed right (to prevent doublepress) (variable boolean to check for states and state based coding)
         right_pressed = False
 
-        #infinite loop running our econdary hub all logic in here (right_pressed defined out so that there is less unnessasary operations)
+        #infinite loop running our secondary hub all logic in here (right_pressed defined out so that there is less unnessasary operations)
         while True:
             #variable we use for colorpicking and checking always defined at top of the loop
             readcolor = self.sensor.color()
