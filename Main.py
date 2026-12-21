@@ -17,7 +17,7 @@ from Mission_codes.M03_daphne import daphne
 from Mission_codes.M06_teemo import teemo
 from Mission_codes.M07_noahXremiXjiggle import noahXremiXjiggle
 from Mission_codes.M08_wael import waelandremi
-from Mission_codes.M09_miaXluke import miaxluke
+from Mission_codes.M09_miaxluke import miaxluke
 from Mission_codes.M12_teemoXmia import teemoXmia
 from Mission_codes.M13_khai import khai
 from Mission_codes.M_UND_swapside import swapside
@@ -33,7 +33,7 @@ class mission_selector(fullbot):
     #   numtolet: an array to index which letter to show based on index (slightly unnessacary, not true indexing of codes instead doing a raed through)
     def __init__(self):
         super().__init__()
-        self.colorcode = {
+        self.colorcode1 = {
             Color.RED: [daphne, haydn_104_opening],
             Color.YELLOW: [mia, haydn_104_opening],
             Color.DARK_GREY: [wael, haydn_104_opening],
@@ -58,9 +58,10 @@ class mission_selector(fullbot):
     #acutall color picker, uses _run_mission_tak to run codes asyncronously. checks color -> looks up color in dictionary -> runs code
     def colorrun(self, colorread):
         print('running colorrun on color:', colorread)
-        if colorread in self.colorcode:
-            mission_func = self.colorcode[colorread][0]
-            song = self.colorcode[colorread][1]
+        activemode = self.colorcode1 if self.mode == 1 else self.colorcode2
+        if colorread in activemode:
+            mission_func = self.activemode[colorread][0]
+            song = self.activemode[colorread][1]
             #this part is just a asyncronous task running both mission and song
             run_task(multitask(
                 self._run_mission_task(mission_func),
@@ -75,7 +76,7 @@ class mission_selector(fullbot):
         #right_pressed is a flag to check is we have already pressed right (to prevent doublepress) (variable boolean to check for states and state based coding)
         right_pressed = False
 
-        #infinite loop running our econdary hub all logic in here (right_pressed defined out so that there is less unnessasary operations)
+        #infinite loop running our secondary hub all logic in here (right_pressed defined out so that there is less unnessasary operations)
         while True:
             #variable we use for colorpicking and checking always defined at top of the loop
             readcolor = self.sensor.color()
