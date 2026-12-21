@@ -41,19 +41,6 @@ class mission_selector(fullbot):
             Color.ORANGE: [teemo, ants_go_marching],
             Color.LIGHT_BLUE: [noahXremiXjiggle, final_countdown],
             #Color.NONE: [swapside, haydn_104_opening],
-            #Color.NONE: [waelandremi, haydn_104_opening],
-            Color.NONE: [miaxluke, haydn_104_opening],
-            Color.LIGHT_GREY: [khai, haydn_104_opening]
-        }
-        self.colorcode2 = {
-            Color.RED: [daphne, haydn_104_opening],
-            Color.YELLOW: [mia, haydn_104_opening],
-            Color.DARK_GREY: [wael, haydn_104_opening],
-            Color.WHITE: [teemoXmia, haydn_104_opening],
-            Color.ORANGE: [teemo, ants_go_marching],
-            Color.LIGHT_BLUE: [noahXremiXjiggle, final_countdown],
-            #Color.NONE: [swapside, haydn_104_opening],
-            #Color.NONE: [waelandremi, haydn_104_opening],
             Color.NONE: [miaxluke, haydn_104_opening],
             Color.LIGHT_GREY: [khai, haydn_104_opening]
         }
