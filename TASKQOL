@@ -1,0 +1,12 @@
+[
+    {
+        "key": "ctrl+enter",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Pybricks: Run USB"
+    },
+    {
+        "key": "ctrl+shift+enter",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Pybricks: Run BLE"
+    }
+]
