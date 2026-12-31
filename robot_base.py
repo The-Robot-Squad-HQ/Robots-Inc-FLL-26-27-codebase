@@ -102,15 +102,13 @@ class turn_base_class(robot_base_class):
         else:
             self.db.turn(angle, wait=False)
     
-    #lwt left wide turn uses the curve function of pybricks plus some math we built to turn around a point
     async def Lwturn(self, radius, angle, velo):
         self.db.settings(straight_speed=abs(velo))
-        await self.db.curve(abs(radius) + (self.trackwidth / 2), -angle)
-    
-    #rwt same as lwt but right
+        await self.db.curve(radius + (-(self.trackwidth / 2) if radius < 0 else (self.trackwidth / 2)), -abs(angle))
+
     async def Rwturn(self, radius, angle, velo):
         self.db.settings(straight_speed=abs(velo))
-        await self.db.curve(abs(radius) + (self.trackwidth / 2), angle)
+        await self.db.curve(radius + (-(self.trackwidth / 2) if radius < 0 else (self.trackwidth / 2)), abs(angle))
 
     #larct left arc turn uses a wideturn around 0 (the wheel of the bot)
     async def Larc_turn(self, angle, velo):
