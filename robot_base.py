@@ -126,4 +126,3 @@ class fullbot(robot_base_class):
         self.straight = straight_base_class()
         self.turn = turn_base_class()
         self.time = time_class()
-        self.mode = 1
