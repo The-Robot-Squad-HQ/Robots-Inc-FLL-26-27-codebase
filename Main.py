@@ -40,8 +40,8 @@ class mission_selector(fullbot):
             Color.WHITE: [teemoXmiaXkhai, haydn_104_opening],
             Color.ORANGE: [teemo, ants_go_marching],
             Color.LIGHT_BLUE: [noahXremiXjiggle, final_countdown],
-            #Color.NONE: [swapside, haydn_104_opening],
-            Color.NONE: [miaxluke, haydn_104_opening],
+            Color.NONE: [swapside, haydn_104_opening],
+            #Color.NONE: [miaxluke, haydn_104_opening],
             Color.LIGHT_GREY: [khai, haydn_104_opening]
         }
         self.numtolet = [
